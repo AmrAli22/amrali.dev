@@ -1,4 +1,5 @@
 @import '@fontsource-variable/geist';
+@import '@fontsource-variable/playfair-display';
 
 @tailwind base;
 @tailwind components;
@@ -26,8 +27,8 @@ body {
 
 h1, h2, h3, h4 {
   font-family: theme('fontFamily.display');
-  letter-spacing: -0.025em;
-  font-weight: 600;
+  letter-spacing: -0.015em;
+  font-weight: 500;
   color: theme('colors.ink');
 }
 
