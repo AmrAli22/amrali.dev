@@ -27,7 +27,7 @@ import { skills } from '../data/skills';
 
     <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6 md:gap-8">
       {skills.map((group) => (
-        <div class="p-5 md:p-6 rounded-xl border border-line hover:border-ink/30 transition-colors duration-300">
+        <div class="p-5 md:p-6 rounded-apple bg-paper-raised transition-colors duration-300">
           <div class="flex items-center gap-3 mb-4">
             <Icon
               name={group.icon}
@@ -40,7 +40,7 @@ import { skills } from '../data/skills';
           </div>
           <ul class="flex flex-wrap gap-1.5">
             {group.items.map((item) => (
-              <li class="inline-flex items-center px-2.5 py-1 rounded-md bg-paper border border-line text-[12px] text-muted font-medium">
+              <li class="inline-flex items-center px-3 py-1 rounded-full bg-paper border border-ink/10 text-[12px] text-muted font-medium">
                 {item}
               </li>
             ))}

@@ -1,5 +1,4 @@
-@import '@fontsource-variable/geist';
-@import '@fontsource-variable/playfair-display';
+@import '@fontsource-variable/inter';
 
 @tailwind base;
 @tailwind components;
@@ -21,20 +20,19 @@ body {
   background: theme('colors.paper');
   color: theme('colors.ink');
   font-family: theme('fontFamily.body');
-  font-feature-settings: 'cv11', 'ss01';
   overflow-x: hidden;
 }
 
 h1, h2, h3, h4 {
   font-family: theme('fontFamily.display');
   letter-spacing: -0.015em;
-  font-weight: 500;
+  font-weight: 600;
   color: theme('colors.ink');
 }
 
 ::selection {
   background: theme('colors.accent');
-  color: theme('colors.paper');
+  color: #ffffff;
 }
 
 :focus-visible {
