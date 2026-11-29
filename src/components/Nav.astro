@@ -8,6 +8,7 @@ const links = [
   { href: '#education', label: 'Education' },
   { href: '#contact', label: 'Connect' },
 ];
+const resumeHref = '/Amr-Abd-Elhady-Ali-Resume.pdf';
 ---
 
 <header class="fixed top-0 inset-x-0 z-40 backdrop-blur-md bg-paper/70 border-b border-line/60">
@@ -24,10 +25,49 @@ const links = [
           >{l.label}</a>
         </li>
       ))}
+      <li>
+        <a
+          href={resumeHref}
+          download
+          class="group inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-full bg-ink text-white hover:bg-ink-dark transition-colors duration-200"
+        >
+          <span>Resume</span>
+          <svg
+            width="12"
+            height="12"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="2.2"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            class="transition-transform duration-200 group-hover:translate-y-0.5"
+            aria-hidden="true"
+          >
+            <path d="M12 3v14M19 10l-7 7-7-7M5 21h14" />
+          </svg>
+        </a>
+      </li>
     </ul>
     <a
-      href="#contact"
-      class="md:hidden text-[13px] font-medium text-accent"
-    >Contact</a>
+      href={resumeHref}
+      download
+      class="md:hidden inline-flex items-center gap-1.5 text-[13px] font-medium text-ink"
+    >
+      Resume
+      <svg
+        width="12"
+        height="12"
+        viewBox="0 0 24 24"
+        fill="none"
+        stroke="currentColor"
+        stroke-width="2.2"
+        stroke-linecap="round"
+        stroke-linejoin="round"
+        aria-hidden="true"
+      >
+        <path d="M12 3v14M19 10l-7 7-7-7M5 21h14" />
+      </svg>
+    </a>
   </nav>
 </header>
