@@ -54,11 +54,16 @@ export default {
       },
       animation: {
         marquee: 'marquee 36s linear infinite',
+        'marquee-reverse': 'marquee-reverse 48s linear infinite',
       },
       keyframes: {
         marquee: {
           '0%': { transform: 'translateX(0)' },
           '100%': { transform: 'translateX(-50%)' },
+        },
+        'marquee-reverse': {
+          '0%': { transform: 'translateX(-50%)' },
+          '100%': { transform: 'translateX(0)' },
         },
       },
     },

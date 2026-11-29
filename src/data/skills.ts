@@ -18,7 +18,7 @@ export const skills: SkillGroup[] = [
   {
     title: 'Architecture',
     icon: 'lucide:git-branch',
-    items: ['MVVM', 'VIPER', 'Interactor-Presenter-View', 'Clean Architecture'],
+    items: ['MVVM', 'VIPER', 'Clean Architecture', 'SOLID'],
   },
   {
     title: 'Real-time & Networking',
@@ -51,7 +51,7 @@ export const skills: SkillGroup[] = [
     items: [
       'Arabic & RTL localization',
       'Banking security',
-      'HIPAA compliance',
+      'Government-integrated workflows',
       'App Store deployment',
     ],
   },

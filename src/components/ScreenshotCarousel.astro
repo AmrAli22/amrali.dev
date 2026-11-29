@@ -15,14 +15,14 @@ const showControls = images.length > 1;
     style="scrollbar-width: none;"
   >
     {images.map((src, i) => (
-      <div class="snap-start shrink-0 h-[240px] md:h-[300px]">
+      <div class="snap-start shrink-0 h-[240px] md:h-[300px] overflow-hidden rounded-xl border border-line shadow-sm bg-paper">
         <img
           src={src}
           alt={`${name} screenshot ${i + 1}`}
           loading={i === 0 ? 'eager' : 'lazy'}
           decoding="async"
           draggable="false"
-          class="h-full w-auto object-cover rounded-xl border border-line shadow-sm bg-paper select-none"
+          class="h-full w-auto object-cover select-none transition-transform duration-500 ease-out hover:scale-[1.04]"
         />
       </div>
     ))}

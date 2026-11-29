@@ -8,16 +8,16 @@ export const principles: Principle[] = [
   {
     number: '01',
     title: 'Work where others don’t',
-    body: 'Arabic-first product with full RTL, deep context for the Saudi and Gulf markets, and the regulated-industry patterns most teams never need to touch — HIPAA, banking security, App Store submissions across regions.',
+    body: 'Real-time auctions in a regulated Saudi real-estate market. Government-integrated property documentation. Enterprise banking releases across regions. The kind of production where shortcuts show up fast — and don’t pass review.',
   },
   {
     number: '02',
     title: 'Architect for change',
-    body: 'Live codebases get refactored, not rewritten. I lead incremental UIKit → SwiftUI migrations, pick architectures (MVVM, VIPER, IPV) that fit the team, and set review and testing standards that hold up as the product grows.',
+    body: 'Live codebases get refactored, not rewritten. I lead incremental UIKit → SwiftUI migrations, pick architectures that fit the team (MVVM, VIPER, Clean Architecture), and set review and testing standards that hold up as the product grows.',
   },
   {
     number: '03',
     title: 'Ship, then own it',
-    body: 'A release is the start of the work. I track crashes, load times, and post-release bug counts, and I measure what I improve — 30% fewer post-release bugs, 40% faster load times, 25% lower crash rates, all shipped and verified.',
+    body: 'A release is the start of the work, not the end. I track crashes, load times, and post-release bugs, respond to App Store reviews, and keep shipping improvements once the launch screenshots are old news.',
   },
 ];

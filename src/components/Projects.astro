@@ -33,7 +33,7 @@ import ScreenshotCarousel from './ScreenshotCarousel.astro';
         const isMultiApp = p.apps && p.apps.length >= 2;
         const primary = p.apps?.[0];
         return (
-          <article class="group p-6 md:p-10 rounded-apple bg-paper-raised transition-colors duration-300" data-reveal>
+          <article class="group p-6 md:p-10 rounded-apple bg-paper-raised transition-all duration-500 hover:-translate-y-1 hover:shadow-[0_18px_40px_-20px_rgba(29,29,31,0.18)]" data-reveal>
             {isMultiApp ? (
               <div>
                 <div class="flex flex-wrap items-baseline gap-x-3 gap-y-1 text-[12px] tracking-wide uppercase text-subtle font-medium">

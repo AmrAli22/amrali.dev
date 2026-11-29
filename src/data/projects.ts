@@ -27,18 +27,19 @@ export const projects: Project[] = [
     role: 'Senior iOS Engineer',
     year: '2023 — Present',
     tagline:
-      'Leading iOS across three production apps for a Saudi PropTech group — auctions, property documentation, and commercial leasing — through an incremental UIKit → SwiftUI migration with zero downtime.',
+      'Leading iOS across three production apps for a Saudi PropTech group — real-time auctions, government-regulated property documentation, and commercial leasing — through an incremental UIKit → SwiftUI migration with zero downtime.',
     impact: [
       'Architected an incremental UIKit → SwiftUI migration across multiple production apps, starting from the auth and auctions modules.',
-      'Built a real-time auction system using SignalR with JWT-scoped user groups, MapKit, and Arabic countdown timers.',
-      'Reduced post-release bugs by 30% through structured code review and added unit and UI test coverage.',
+      'Built a real-time auction system on SignalR with JWT-scoped user groups, MapKit map search, and Arabic countdown timers under the Saudi General Real Estate Authority (REGA) auction rules.',
+      'Shipped a property-documentation flow integrated with Ejar, the Saudi national rental platform, turning multi-step paperwork into an in-app journey auditors can follow end-to-end.',
+      'Ran code review and the test-coverage plan across the three apps, keeping post-release incident rates low across a product used in a Finance-category App Store listing.',
     ],
-    tech: ['Swift', 'SwiftUI', 'UIKit', 'Combine', 'SignalR', 'Alamofire', 'MapKit', 'Arabic / RTL', 'Interactor-Presenter-View'],
+    tech: ['Swift', 'SwiftUI', 'UIKit', 'Combine', 'SignalR', 'Alamofire', 'MapKit', 'Arabic / RTL', 'MVVM'],
     apps: [
       {
         name: 'Zayid',
-        tagline: 'Real-time real estate auctions for the Saudi market.',
-        url: 'https://apps.apple.com/eg/app/zayid-%D8%B2%D8%A7%D8%A6%D8%AF/id6480176033',
+        tagline: 'Real-time real estate auctions for the Saudi market — REGA-compliant, Finance category, bilingual AR/EN.',
+        url: 'https://apps.apple.com/sa/app/zayid-%D8%B2%D8%A7%D8%A6%D8%AF/id6480176033',
         cta: 'View on App Store',
         screenshots: [
           '/projects/sadan/zayid-1.jpg',
@@ -51,8 +52,8 @@ export const projects: Project[] = [
       },
       {
         name: 'Damin',
-        tagline: 'Residential and commercial property documentation, integrated with Ejar.',
-        url: 'https://apps.apple.com/eg/app/damin-%D8%B6%D8%A7%D9%85%D9%86/id6523430369',
+        tagline: 'Property documentation for Saudi Arabia — residential and commercial contracts, integrated with Ejar.',
+        url: 'https://apps.apple.com/sa/app/damin-%D8%B6%D8%A7%D9%85%D9%86/id6523430369',
         cta: 'View on App Store',
         screenshots: [
           '/projects/sadan/damin-1.png',
@@ -75,16 +76,16 @@ export const projects: Project[] = [
   },
   {
     slug: 'asseco',
-    name: 'Asseco',
-    subtitle: 'European Banking Apps',
+    name: 'Asseco — CEC Bank',
+    subtitle: 'Mobile Banking, Romania',
     role: 'iOS Engineer',
     year: '2022 — 2023',
     tagline:
-      'Hardened security and modernized legacy Objective-C codebases for banks across Bosnia, Croatia, and Romania.',
+      'Hardened security and modernized legacy Objective-C code for CEC Bank, a national Romanian bank, as part of Asseco’s multi-region banking portfolio.',
     impact: [
-      'Strengthened encryption protocols, lifting banking-app security compliance by 40%.',
-      'Refactored critical Objective-C modules to modern Swift, improving runtime performance by 35%.',
-      'Owned the App Store submission process across multiple regional banking apps.',
+      'Strengthened encryption and secure-storage patterns across the retail banking app, aligning the codebase with Asseco’s banking-compliance baseline.',
+      'Refactored critical Objective-C modules to modern Swift, cutting back legacy complexity in the parts of the app most touched by every release.',
+      'Owned the App Store submission process for the Romanian release train and supported shared code paths across other Asseco regional bank apps.',
     ],
     tech: ['Swift', 'Objective-C', 'UIKit', 'Encryption', 'Banking Compliance', 'Multi-region deployment'],
     apps: [
@@ -147,13 +148,14 @@ export const projects: Project[] = [
     subtitle: 'Healthcare Platform',
     role: 'iOS Developer',
     year: '2020 — 2021',
-    tagline: 'HIPAA-compliant medical app with video consultations, payments, and live tracking.',
+    tagline:
+      'Patient healthcare app with video consultations, booking, payments, and live tracking across doctors, clinics, labs, and pharmacies.',
     impact: [
-      'Cut app load time by 40% through caching, threading, and memory optimization.',
-      'Built a CI/CD pipeline with Jenkins and Bitrise, reducing deploy time by 50%.',
-      'Reduced crash rate by 25% by introducing unit testing across critical flows.',
+      'Shipped video consultation, appointment booking, and payment flows on a healthcare-grade stack.',
+      'Set up a CI/CD pipeline on Jenkins and Bitrise, cutting the manual release work needed each sprint.',
+      'Added unit testing across critical flows and tightened crash reporting to stabilise the release train.',
     ],
-    tech: ['Swift', 'UIKit', 'HealthKit', 'HIPAA', 'Jenkins', 'Bitrise', 'Fastlane', 'AVFoundation'],
+    tech: ['Swift', 'UIKit', 'HealthKit', 'Jenkins', 'Bitrise', 'Fastlane', 'AVFoundation'],
     apps: [
       {
         name: 'El Shefaa',

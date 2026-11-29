@@ -7,9 +7,7 @@ const items = [
   'CEC Bank',
   'Kyan Quality',
   'El Shefaa',
-  'Aljoud',
   'Saudi Arabia',
-  'UAE',
   'Europe',
 ];
 // Duplicate so the -50% keyframe produces a seamless loop
@@ -20,15 +18,27 @@ const loop = [...items, ...items];
   aria-hidden="true"
   class="bg-paper border-y border-ink/5 overflow-hidden select-none"
 >
-  <div class="py-5 md:py-6">
+  <div class="py-5 md:py-6 space-y-2">
     <div class="flex items-center gap-10 md:gap-14 w-max animate-marquee">
       {loop.map((it, i) => (
         <span class="flex items-center gap-10 md:gap-14 shrink-0">
-          <span class="font-display text-[clamp(1.4rem,3.5vw,2.4rem)] tracking-tighter2 text-ink/80 font-semibold whitespace-nowrap">
+          <span class="font-display text-[clamp(1.4rem,3.5vw,2.4rem)] tracking-tighter2 text-ink font-semibold whitespace-nowrap">
             {it}
           </span>
           {i < loop.length - 1 && (
             <span class="h-1.5 w-1.5 rounded-full bg-ink/25 shrink-0" aria-hidden="true"></span>
+          )}
+        </span>
+      ))}
+    </div>
+    <div class="flex items-center gap-10 md:gap-14 w-max animate-marquee-reverse">
+      {loop.map((it, i) => (
+        <span class="flex items-center gap-10 md:gap-14 shrink-0">
+          <span class="font-display text-[clamp(1.4rem,3.5vw,2.4rem)] tracking-tighter2 text-subtle font-light whitespace-nowrap italic">
+            {it}
+          </span>
+          {i < loop.length - 1 && (
+            <span class="h-1 w-1 rounded-full bg-ink/15 shrink-0" aria-hidden="true"></span>
           )}
         </span>
       ))}
