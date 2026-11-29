@@ -33,7 +33,7 @@ export const experience: ExperienceEntry[] = [
     end: 'Apr 2022',
     location: 'Remote',
     summary:
-      'Shipped Aljoud, an integrated university learning marketplace with structured courses, in-app purchases, and PDFKit-rendered study materials across multiple universities and majors.',
+      'Shipped Kyan Quality, an enterprise quality-management iOS app for Kyan Coffee — role-based audits, standardized violations, and compliance reporting across 400+ branches.',
   },
   {
     company: 'Medica Healthy',
