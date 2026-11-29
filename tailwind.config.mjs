@@ -11,10 +11,8 @@ export default {
         line: '#D2D2D7',
         muted: '#424245',
         subtle: '#6E6E73',
-        accent: '#0071E3',
-        'accent-hover': '#0077ED',
-        'accent-soft': '#E8F2FC',
-        'accent-ink': '#FFFFFF',
+        accent: '#1D1D1F',
+        'accent-hover': '#000000',
       },
       fontFamily: {
         display: [
@@ -53,6 +51,15 @@ export default {
       },
       borderRadius: {
         apple: '18px',
+      },
+      animation: {
+        marquee: 'marquee 36s linear infinite',
+      },
+      keyframes: {
+        marquee: {
+          '0%': { transform: 'translateX(0)' },
+          '100%': { transform: 'translateX(-50%)' },
+        },
       },
     },
   },

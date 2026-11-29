@@ -7,7 +7,7 @@ const githubUrl = 'https://github.com/AmrAli22';
 <section
   id="contact"
   aria-labelledby="contact-heading"
-  class="border-t border-line"
+  class="bg-paper-raised"
 >
   <div class="mx-auto max-w-content px-5 md:px-8 py-24 md:py-36">
     <div class="grid md:grid-cols-12 gap-10 md:gap-16">
@@ -15,13 +15,18 @@ const githubUrl = 'https://github.com/AmrAli22';
         <h2
           id="contact-heading"
           class="text-[11px] tracking-[0.22em] uppercase text-subtle font-medium"
+          data-reveal
         >
           07 / Let&rsquo;s Connect
         </h2>
       </div>
 
       <div class="md:col-span-9">
-        <p class="font-display text-[clamp(1.4rem,3vw,2.1rem)] leading-[1.35] tracking-tightish text-ink max-w-3xl font-medium">
+        <p
+          class="font-display text-[clamp(1.75rem,3.8vw,2.8rem)] leading-[1.15] tracking-tighter2 text-ink max-w-3xl font-semibold"
+          data-reveal
+          data-reveal-delay="80"
+        >
           Open to Senior iOS Engineer roles in Saudi Arabia, UAE, and remote
           across the Gulf.
         </p>
@@ -33,7 +38,7 @@ const githubUrl = 'https://github.com/AmrAli22';
           <button
             type="button"
             data-copy={email}
-            class="group inline-flex items-baseline gap-3 text-left font-display text-[clamp(1.6rem,5vw,3rem)] tracking-tighter2 text-ink hover:text-accent transition-colors duration-200"
+            class="group inline-flex items-baseline gap-3 text-left font-display text-[clamp(1.6rem,5vw,3rem)] tracking-tighter2 text-ink hover:text-subtle transition-colors duration-200"
             aria-label={`Copy email ${email} to clipboard`}
           >
             <span>{email}</span>
@@ -59,7 +64,7 @@ const githubUrl = 'https://github.com/AmrAli22';
             </p>
             <a
               href={linkedinUrl}
-              class="text-[15px] text-ink hover:text-accent transition-colors"
+              class="text-[15px] text-ink hover:text-subtle transition-colors"
               target="_blank"
               rel="noreferrer noopener"
             >linkedin.com/in/theamrali</a>
@@ -70,7 +75,7 @@ const githubUrl = 'https://github.com/AmrAli22';
             </p>
             <a
               href={githubUrl}
-              class="text-[15px] text-ink hover:text-accent transition-colors"
+              class="text-[15px] text-ink hover:text-subtle transition-colors"
               target="_blank"
               rel="noreferrer noopener"
             >github.com/AmrAli22</a>
@@ -105,7 +110,7 @@ const githubUrl = 'https://github.com/AmrAli22';
         await navigator.clipboard.writeText(email);
         state.textContent = 'Copied';
         state.style.opacity = '1';
-        state.style.color = '#1E3A8A';
+        state.style.color = '#1D1D1F';
         setTimeout(() => {
           state.style.opacity = '0';
           setTimeout(() => {

@@ -5,7 +5,6 @@ import { degrees, certifications } from '../data/education';
 <section
   id="education"
   aria-labelledby="education-heading"
-  class="border-t border-line"
 >
   <div class="mx-auto max-w-content px-5 md:px-8 py-20 md:py-32">
     <div class="grid md:grid-cols-12 gap-10 md:gap-16 mb-12 md:mb-16">
@@ -13,12 +12,17 @@ import { degrees, certifications } from '../data/education';
         <h2
           id="education-heading"
           class="text-[11px] tracking-[0.22em] uppercase text-subtle font-medium"
+          data-reveal
         >
           06 / Education & Learning
         </h2>
       </div>
       <div class="md:col-span-9">
-        <p class="font-display text-[clamp(1.4rem,3vw,2.1rem)] leading-[1.35] tracking-tightish text-ink max-w-3xl font-medium">
+        <p
+          class="font-display text-[clamp(1.75rem,3.8vw,2.8rem)] leading-[1.15] tracking-tighter2 text-ink max-w-3xl font-semibold"
+          data-reveal
+          data-reveal-delay="80"
+        >
           Strong foundations. Continuous learning.
         </p>
       </div>
@@ -55,7 +59,7 @@ import { degrees, certifications } from '../data/education';
                 {c.url ? (
                   <a
                     href={c.url}
-                    class="font-display text-[15px] md:text-[16px] text-ink font-semibold tracking-tightish hover:text-accent transition-colors"
+                    class="font-display text-[15px] md:text-[16px] text-ink font-semibold tracking-tightish hover:text-subtle transition-colors"
                     target="_blank"
                     rel="noreferrer noopener"
                   >

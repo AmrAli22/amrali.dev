@@ -1,5 +1,12 @@
 ---
 import { impactStats } from '../data/impact';
+
+type Parsed = { num: number; suffix: string } | null;
+function parseStat(value: string): Parsed {
+  const m = value.match(/^(\d+)(.*)$/);
+  if (!m) return null;
+  return { num: Number.parseInt(m[1], 10), suffix: m[2] ?? '' };
+}
 ---
 
 <section
@@ -13,33 +20,51 @@ import { impactStats } from '../data/impact';
         <h2
           id="impact-heading"
           class="text-[11px] tracking-[0.22em] uppercase text-white/60 font-medium"
+          data-reveal
         >
           02 / Impact
         </h2>
       </div>
       <div class="md:col-span-9">
-        <p class="font-display text-[clamp(1.75rem,3.8vw,2.8rem)] leading-[1.15] tracking-tighter2 text-white max-w-3xl font-semibold">
+        <p
+          class="font-display text-[clamp(1.75rem,3.8vw,2.8rem)] leading-[1.15] tracking-tighter2 text-white max-w-3xl font-semibold"
+          data-reveal
+          data-reveal-delay="80"
+        >
           Measured in outcomes. Built across markets.
         </p>
       </div>
     </div>
 
     <dl class="grid grid-cols-2 md:grid-cols-3 gap-y-10 md:gap-y-14 gap-x-6 md:gap-x-10">
-      {impactStats.map((s) => (
-        <div class="flex flex-col">
-          <dt class="font-display text-[clamp(2.4rem,6vw,4rem)] leading-none tracking-tighter2 text-accent font-semibold">
-            {s.value}
-          </dt>
-          <dd class="mt-3 flex flex-col">
-            <span class="text-[11px] tracking-[0.22em] uppercase text-white font-semibold">
-              {s.label}
-            </span>
-            <span class="mt-1.5 text-[14px] md:text-[15px] text-white/70 leading-relaxed max-w-xs">
-              {s.caption}
-            </span>
-          </dd>
-        </div>
-      ))}
+      {impactStats.map((s, i) => {
+        const parsed = parseStat(s.value);
+        return (
+          <div class="flex flex-col" data-reveal data-reveal-delay={100 + i * 60}>
+            {parsed ? (
+              <dt
+                class="font-display text-[clamp(2.6rem,6.4vw,4.2rem)] leading-none tracking-tighter2 text-white font-semibold tabular-nums"
+                data-count-to={parsed.num}
+                data-count-suffix={parsed.suffix}
+              >
+                0{parsed.suffix}
+              </dt>
+            ) : (
+              <dt class="font-display text-[clamp(2.6rem,6.4vw,4.2rem)] leading-none tracking-tighter2 text-white font-semibold">
+                {s.value}
+              </dt>
+            )}
+            <dd class="mt-3 flex flex-col">
+              <span class="text-[11px] tracking-[0.22em] uppercase text-white font-semibold">
+                {s.label}
+              </span>
+              <span class="mt-1.5 text-[14px] md:text-[15px] text-white/70 leading-relaxed max-w-xs">
+                {s.caption}
+              </span>
+            </dd>
+          </div>
+        );
+      })}
     </dl>
   </div>
 </section>
